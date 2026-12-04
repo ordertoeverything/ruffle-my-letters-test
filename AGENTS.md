@@ -48,6 +48,13 @@ Everything is in `index.html` unless it says otherwise.
 - Never mention cows anywhere.
 
 ## Publishing
-When the change is checked, save it as a commit with a short plain message describing the change
-(for example "Add fidget bookmark photo"). Then tell Julia: "Your change is saved. Open GitHub
-Desktop and click Push origin to put it on your website. It shows up in a minute or two."
+When the change is checked, publish it yourself. Julia should never have to run a command.
+1. `git add -A`
+2. `git commit -m "<short plain message>"` (for example "Add fidget bookmark photo")
+3. `git push`
+
+Then tell Julia in plain words what you changed and: "It's on your website now. It can take a
+minute or two to show up, so refresh the page if you don't see it yet."
+
+If the push fails, do not try to fix GitHub settings or sign-ins. Tell Julia: "Your change is
+saved on your computer but didn't reach your website. Send Melynda a message." and stop.
