@@ -73,7 +73,7 @@ const gallery = document.querySelector('#gallery');
 const cards = [...gallery.querySelectorAll('.orbit-card')];
 const ring = gallery.querySelector('.orbit-ring');
 const caption = document.querySelector('#photo-caption');
-const captions = ['A little focus for the next line', 'Colorful company for a good book', 'A playful print between the pages', 'One sentence at a time', 'Made for time between the pages', 'One line in view', 'A closer look at the fabric', 'A guide in its natural habitat'];
+const captions = ['A little focus for the next line', 'Colorful company for a good book', 'A playful print between the pages', 'One sentence at a time', 'Made for time between the pages', 'One line in view', 'A closer look at the fabric', 'A guide right where it belongs.'];
 // Product destinations are configured per photo in index.html. Empty URLs stay browse-only.
 const productLinks = cards.map(card => {
   const value = card.dataset.productUrl?.trim();
